@@ -33,6 +33,10 @@ module load Nextflow
 nextflow run main.nf --sample YOUR_SAMPLE --replicate YOUR_REPLICATE –c nextflow.config -work-dir results
 ```
 
+The screenshot below shows an example workflow execution.
+
+<img src="Nextflow_tmux.png" alt="Nextflow tmux" width="600">
+
 ## 5. Output organisation
    
 Relevant intermediate and final output files are made accessible through a centralised directory using symbolic links (the first work folder in `results`).

@@ -43,6 +43,9 @@ Individual software components and their implementation details are withheld due
 ## Code attribution
 The pipeline was based on a workflow concept developed by external collaborators and was implemented in Nextflow by mg-200. Some Bash and R scripts incorporated into the workflow were adapted from scripts originally developed by colleagues.
 
+## Acknowledgements
+Guidance from training.nextflow.io, Stack Overflow and OpenAI ChatGPT (GPT-4), 2026.
+
 ## Confidentiality
 The complete workflow source code, custom scripts, software environment definitions and tool-specific implementation details are maintained separately and are not included in this public repository.
 

@@ -28,7 +28,7 @@ This repository provides a technical overview and selected illustrative componen
 
 The workflow integrates multiple independent processing components.
 
-
+![Alt text](docs/workflow_architecture.png)
 
 Individual software components and their implementation details are withheld due to confidentiality restrictions.
 

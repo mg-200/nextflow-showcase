@@ -47,6 +47,7 @@ The pipeline was based on a workflow concept developed by external collaborators
 Guidance from training.nextflow.io, Stack Overflow and OpenAI ChatGPT (GPT-4), 2026.
 
 ## Confidentiality
+> [!IMPORTANT]
 The complete workflow source code, custom scripts, software environment definitions and tool-specific implementation details are maintained separately and are not included in this public repository.
 
 The documentation provided here is intended to demonstrate workflow architecture, technical design and implementation experience rather than provide an executable release.
